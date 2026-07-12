@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Amazon landing
+        </title>
+        <style>
+            header {
+                display:flex;
+                justify-content: space-between;
+                align-items: center;
+                border-top: 2px solid black;
+                background-color: rgba(32, 31, 31, 0.458);
+            }
+           
+            nav {
+                color:blue;
+            }
+            .intro {
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                flex-direction: column;
+                border-top: 2px solid black;
+                border-bottom: 2px solid black;
+                padding-bottom: 20px;
+                gap: 10px;
+                
+            }
+            .intro h2 {
+                margin-bottom: 5px;
+            }
+            .hey {
+                display:flex;
+                flex-direction: column;
+                
+                
+            }
+            .heading {
+                display: flex;
+                flex-direction: column;
+                background-color: rgba(32, 31, 31, 0.458); 
+            }
+            .features{
+                display: flex;
+                justify-content: center;
+                flex-direction: row;
+                border-bottom: 2px solid black;
+                gap:10px;
+                background-color: rgba(32, 31, 31, 0.458);
+            }
+            .set{
+                border-radius: 10px solid black;
+                box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+                justify-content: center;
+                align-items: center;
+                width: 300px;
+                height: 200px;
+                background-color: aliceblue;
+            }
+            .gallery{
+                display: flex;
+                justify-content: center;
+                flex-direction: row;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                gap:30px;
+            }
+            .photo {
+                justify-content: center;
+                align-items: center;
+                width: 300px;
+                height: 300px;
+            }
+            .contact{
+                
+                border-top: 2px solid black;
+            }
+            form{
+                display:flex;
+                flex-direction: column;
+            }
+            footer{
+                background-color: black;
+                display: flex;
+                flex-direction: row;
+                color: beige;
+            }
+            .heading{
+                display: flex;
+                flex-direction: column;
+                justify-content: space-around;
+                align-content: center;
+            }
+        </style>
+    </head>
+   
+    <body>
+        <header>
+            <h1>LOGO</h1>
+            <nav>
+                <a href="#home">home</a>
+                <a href="#product">Products</a>
+                <a href="#about">About</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
+        </header>
+        <section class="intro">
+            <div class="hey">
+                <h2>Amazing Product</h2>
+                <p>"the future is here"</p>
+            </div>
+            <div>
+                <button onclick="alert('hello')">Buy Now</button>
+                <button>Learn More</button>
+            </div>
+        </section>
+        <section class="heading">
+            <h2>Features</h2>
+        <section class="features">
+            <div class="set">
+                <h3>Fast</h3>
+            </div>
+            <div class="set">
+                <h3>Long Battery</h3>
+            </div>
+            <div class="set">
+                <h3>Camera</h3>
+            </div>
+        </section>
+        </section>
+        <h3>Gallery</h3>
+        <section class="gallery">
+            <div>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.U_1a5iJBJbGx9huxGsuOEwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="sumsung" class="photo">
+            </div>
+            <div>
+                <img src="https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/02/samsung-galaxy-s23-plus-colors.jpg" alt="sumsung"  class="photo">
+            </div>
+            <div>
+                <img src="https://images.samsung.com/id/smartphones/galaxy-s23/images/galaxy-s23-highlights-kv.jpg" alt="sumsung"  class="photo">
+            </div>
+        </section>
+        
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Name</label>
+                <input id="name type="text">
+                <label for="contact">Contact</label>
+                <input id="contact" type="tel">
+                <label for="email">email</label>
+                <input id="email" type="email">
+            </form>
+            <button type="submit">
+                Send
+            </button>
+        </section>
+        <footer>
+            <div>
+                <h3>Shop</h3>
+                <ul>
+                    <li>Fashion</li>
+                    <li>Electronics</li>
+                    <li>Home appliance</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Learn</h3>
+                <ul>
+                    <li>Blog</li>
+                    <li>Our story</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Help</h3>
+                <ul>
+                    <li>FAQ</li>
+                    <li>Accessibility</li>
+                    <li>Satisfaction Guarantee</li>
+                    <li>Manage subscriptions</li>
+                </ul>
+            </div>
+        </footer>
+    </body>
+</html>
