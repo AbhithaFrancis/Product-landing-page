@@ -1,2 +1,2 @@
 # Product-landing-page
-A simple Amazon-inspired product landing page built using HTML and CSS, featuring a navigation bar, hero section, product features, gallery, contact form, and footer layout.
+This project is a front-end implementation of an Amazon-inspired landing page created using HTML5 and CSS3. It demonstrates the use of modern layout techniques such as Flexbox to design structured sections including a navigation header, product introduction, feature cards, product gallery, contact form, and footer. The project focuses on improving front-end development skills, responsive layout design, and user interface organization.
